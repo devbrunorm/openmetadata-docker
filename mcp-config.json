@@ -1,0 +1,20 @@
+{"mcpServers": {
+    "openmetadata": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://localhost:8585/mcp/sse",
+        "--auth-server-url=http://localhost:8585/mcp",
+        "--client-id=openmetadata",
+        "--verbose",
+        "--clean",
+        "--header",
+        "Authorization:${AUTH_HEADER}"
+      ],
+      "env": {
+        "AUTH_HEADER": "Bearer ${OPENMETADATA_MCP_TOKEN}"
+      }
+    }
+  }
+}
